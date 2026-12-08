@@ -9,6 +9,7 @@
     "url": "git+https://github.com/quentinadam/deno-ensure.git"
   },
   "exports": "./src/mod.ts",
+  "sideEffects": false,
   "imports": {
     "@quentinadam/assert": "jsr:@quentinadam/assert@^0.1.18",
     "typescript": "npm:typescript@^7.0.2"
